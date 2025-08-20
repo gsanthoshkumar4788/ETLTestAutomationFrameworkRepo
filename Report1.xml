@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="9" time="0.130" timestamp="2025-08-10T00:03:15.680545-07:00" hostname="DESKTOP-FUGQNF4"><testcase classname="test_3.MyTestCase" name="test_something" time="0.001"><failure message="AssertionError: True != False">self = &lt;test_3.MyTestCase testMethod=test_something&gt;
+
+    def test_something(self):
+&gt;       self.assertEqual(True, False)  # add assertion here
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: True != False
+
+test_3.py:6: AssertionError</failure></testcase><testcase classname="test_First" name="test1" time="0.001" /><testcase classname="test_First" name="test_2" time="0.001" /><testcase classname="test_First" name="test_3" time="0.001" /><testcase classname="test_four" name="test_responsecode200" time="0.001" /><testcase classname="test_four" name="test_responsecode400" time="0.001" /><testcase classname="test_second" name="test_login" time="0.001" /><testcase classname="test_second" name="test_checkout" time="0.001" /><testcase classname="test_second" name="test_logout" time="0.001" /></testsuite></testsuites>
